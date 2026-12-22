@@ -1,0 +1,45 @@
+# TEMPLATE ONLY - replace every example value and path before use.
+# This file does not describe or invent a real dataset.
+name: "Example tabular dataset template"
+identifier: example-tabular-template
+version: "0.1.0"
+root_path: "./relative/path/to/tabular-data"
+source:
+  kind: local
+  path: "./relative/path/to/tabular-data/table.csv"
+modality: tabular
+format: csv
+feature_paths:
+  - "table.csv"
+label_paths: []
+subject_id: subject_id
+session_id: null
+trial_id: null
+timestamp: null
+timestamp_column: visit_date
+sampling_frequency: null
+channel_metadata: {}
+class_definitions:
+  "0": "REPLACE_WITH_CLASS_DEFINITION"
+  "1": "REPLACE_WITH_CLASS_DEFINITION"
+target: label
+feature_columns:
+  - age
+  - biomarker
+split_config:
+  strategy: group
+  group_column: subject_id
+  test_size: 0.2
+  validation_size: 0.2
+  seed: 42
+preprocessing_config:
+  impute_strategy: median
+  scaling: standard
+loading_config: {}
+units:
+  age: years
+license: "REPLACE_WITH_ACTUAL_LICENSE"
+provenance:
+  note: "TEMPLATE: document origin, version, accession, and retrieval date"
+metadata:
+  template: true

@@ -1,0 +1,20 @@
+training:
+  task: classification
+  epochs: 20
+  batch_size: 32
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  optimizer: adamw
+  scheduler: plateau
+  loss: null
+  class_weights: null
+  gradient_clip: 1.0
+  early_stopping_patience: 10
+  early_stopping_monitor: val_loss
+  early_stopping_mode: min
+  resampling: none
+  device: auto
+  verbose: true
+  generate_plots: true
+  threshold: 0.5
+  log_level: INFO

@@ -1,0 +1,23 @@
+data:
+  path: null
+  target: label
+  columns: null
+  test_size: 0.2
+  validation_size: 0.2
+  split_strategy: auto
+  group_column: null
+  time_column: null
+  schema: null
+  tags: []
+  preprocessing:
+    impute_strategy: median
+    numeric_fill_value: 0
+    scaling: standard
+    outlier_clipping: false
+    lower_quantile: 0.01
+    upper_quantile: 0.99
+    categorical_impute_strategy: most_frequent
+    categorical_fill_value: __MISSING__
+    categorical_encoding: onehot
+    feature_selection_k: null
+    task: classification

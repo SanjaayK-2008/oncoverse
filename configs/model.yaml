@@ -1,0 +1,5 @@
+model:
+  name: logistic_regression
+  params:
+    max_iter: 2000
+    class_weight: null

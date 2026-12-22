@@ -1,0 +1,44 @@
+{
+  "name": "Example imaging dataset template",
+  "identifier": "example-imaging-template",
+  "version": "0.1.0",
+  "root_path": "./relative/path/to/image-data",
+  "source": {
+    "kind": "local",
+    "path": "./relative/path/to/image-data"
+  },
+  "modality": "imaging",
+  "format": "image",
+  "feature_paths": ["subject-0001/image.png"],
+  "label_paths": ["subject-0001/label.png"],
+  "subject_id": null,
+  "session_id": null,
+  "trial_id": null,
+  "timestamp": null,
+  "timestamp_column": null,
+  "sampling_frequency": null,
+  "channel_metadata": {},
+  "class_definitions": {
+    "0": "REPLACE_WITH_CLASS_DEFINITION",
+    "1": "REPLACE_WITH_CLASS_DEFINITION"
+  },
+  "target": null,
+  "feature_columns": [],
+  "split_config": {
+    "strategy": "group",
+    "group_column": "subject_id",
+    "test_size": 0.2,
+    "validation_size": 0.2,
+    "seed": 42
+  },
+  "preprocessing_config": {},
+  "loading_config": {},
+  "units": {},
+  "license": "REPLACE_WITH_ACTUAL_LICENSE",
+  "provenance": {
+    "note": "TEMPLATE: document origin, accession, and retrieval date"
+  },
+  "metadata": {
+    "template": true
+  }
+}

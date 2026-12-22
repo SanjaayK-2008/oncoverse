@@ -1,0 +1,66 @@
+[build-system]
+requires = ["setuptools>=70.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oncoverse"
+version = "0.1.0"
+description = "Computational oncology machine learning research platform."
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26,<3",
+  "pandas>=2.1,<4",
+  "scipy>=1.11,<2",
+  "scikit-learn>=1.4,<2",
+  "torch>=2.2,<3",
+  "matplotlib>=3.8,<4",
+  "seaborn>=0.13,<1",
+  "plotly>=5.20,<7",
+  "PyYAML>=6,<7",
+  "pydantic>=2.7,<3",
+  "fastapi>=0.110,<1",
+  "python-multipart>=0.0.9,<1",
+  "uvicorn>=0.27,<1",
+  "joblib>=1.3,<2",
+  "tqdm>=4.66,<5",
+  "pytest>=8,<10",
+  "httpx>=0.27,<1",
+  "jupyter>=1,<2",
+  "ipykernel>=6,<8",
+  "optuna>=3.6,<5",
+  "shap>=0.44,<1",
+  "captum>=0.7,<1",
+  "imbalanced-learn>=0.12,<1",
+  "torchmetrics>=1.3,<2",
+  "Pillow>=10,<14",
+  "Biopython>=1.83,<2",
+  "openpyxl>=3.1,<4",
+  "pyarrow>=14,<25",
+]
+
+[project.optional-dependencies]
+xgboost = ["xgboost>=2,<4"]
+lightgbm = ["lightgbm>=4,<5"]
+data-formats = ["h5py>=3.10,<4", "zarr>=2.18,<4", "pydicom>=2.4,<4", "nibabel>=5.2,<6"]
+dataset-sources = ["datasets>=2.19,<5", "openml>=0.12,<1", "kagglehub>=0.3,<1"]
+bci = ["mne>=1.6,<2", "brainflow>=5,<6", "pylsl>=1.17,<2"]
+hardware = ["pyserial>=3.5,<4", "pyusb>=1.2,<2", "bleak>=0.21,<1", "paho-mqtt>=2,<3", "websockets>=12,<16", "aiohttp>=3.9,<4"]
+deployment = ["onnx>=1.16,<2", "onnxruntime>=1.18,<2"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+pythonpath = ["src"]
+
+
+[project.scripts]
+oncoverse = "oncoverse.__main__:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+include-package-data = false
+zip-safe = false
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["oncoverse*"]

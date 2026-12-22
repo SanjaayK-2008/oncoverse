@@ -1,0 +1,46 @@
+datasets:
+  catalog_dir: data_storage/dataset_catalog
+  allow_pickle: false
+  max_inspect_bytes: 104857600
+
+acquisition:
+  destination: data_storage/downloads
+  max_download_bytes: 2147483648
+  allow_archives: false
+  resume: true
+
+modalities:
+  image_backend: pillow
+  default_window_size: 256
+  default_stride: 128
+
+bci:
+  read_only: true
+  max_buffer_samples: 1000000
+  recording_dir: data_storage/bci_recordings
+
+hardware:
+  read_only: true
+  allow_actuation: false
+  command_timeout_seconds: 5.0
+  max_commands_per_minute: 30
+
+streaming:
+  max_queue_size: 1024
+  max_history: 1000
+  reconnect_attempts: 3
+  reconnect_delay_seconds: 1.0
+
+bots:
+  enabled: false
+  allow_sensitive_data: false
+  max_history: 500
+
+deployment:
+  output_dir: artifacts/deployments
+  benchmark_iterations: 20
+  parity_atol: 0.00001
+  parity_rtol: 0.0001
+
+plugins:
+  enabled: []
